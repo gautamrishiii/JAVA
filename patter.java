@@ -54,7 +54,7 @@ public class patter {
             System.out.println();
             System.out.println();
             System.out.println();
-            System.out.println("to the all");
+            System.out.println("to the alll");
             System.out.println("all the");
             System.out.println("OL");
             System.out.println("ok");
