@@ -47,7 +47,7 @@ public class patter {
             for(int j=1;j<=i-1;j++){
                 System.out.print(" ");
             }
-            System.out.print("*");
+            System.out.print("**");
             System.out.println();
             System.out.println();
             System.out.println();
