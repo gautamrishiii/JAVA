@@ -47,7 +47,7 @@ public class patter {
             for(int j=1;j<=i-1;j++){
                 System.out.print(" ");
             }
-            System.out.print("**");
+            System.out.print("");
             System.out.println();
             System.out.println();
             System.out.println();
@@ -57,7 +57,7 @@ public class patter {
             System.out.println("to the all of us IN. .");
             System.out.println("all the...");
             System.out.println("OL,.,...;");
-            System.out.println("ok...");
+            System.out.println("ok....");
         }
         
         
